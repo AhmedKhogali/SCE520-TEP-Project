@@ -1,0 +1,20 @@
+{
+  "settings": {
+    "role": "train",
+    "fault": 0,
+    "seed": 12001,
+    "duration_h": 6.0,
+    "onset_h": 1.0,
+    "dt_h": 0.0002777777777777778,
+    "record_interval": 180,
+    "backend": "python"
+  },
+  "run": "train_idv00_seed12001",
+  "role": "train",
+  "fault": 0,
+  "seed": 12001,
+  "samples": 121,
+  "end_time_h": 6.000000000000844,
+  "shutdown": false,
+  "shutdown_time_h": null
+}

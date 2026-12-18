@@ -1,0 +1,2 @@
+train_samples,calibration_samples,components,explained_variance,t2_limit,spe_limit
+327,138,77,0.9502354972315912,143.4653006410878,31.86957552635312

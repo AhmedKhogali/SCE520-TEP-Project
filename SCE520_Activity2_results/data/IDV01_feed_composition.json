@@ -1,0 +1,12 @@
+{
+  "name": "IDV01_feed_composition",
+  "seed": 22001,
+  "requested_h": 6.0,
+  "end_h": 6.000000000000844,
+  "last_record_h": 6.000000000000844,
+  "shutdown": false,
+  "fault": 1,
+  "change": "none",
+  "event_h": 1.0,
+  "elapsed_s": 28.60980359999985
+}

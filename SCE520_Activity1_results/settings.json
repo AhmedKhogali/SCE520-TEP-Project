@@ -1,0 +1,191 @@
+{
+  "faults": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "onset_h": 1.0,
+  "dt_h": 0.0002777777777777778,
+  "record_interval": 180,
+  "warmup_h": 0.5,
+  "lags": 2,
+  "variance": 0.95,
+  "quantile": 0.99,
+  "persistence": 2,
+  "runs": [
+    {
+      "role": "train",
+      "fault": 0,
+      "seed": 12001,
+      "duration_h": 6.0
+    },
+    {
+      "role": "train",
+      "fault": 0,
+      "seed": 12002,
+      "duration_h": 6.0
+    },
+    {
+      "role": "train",
+      "fault": 0,
+      "seed": 12003,
+      "duration_h": 6.0
+    },
+    {
+      "role": "calibration",
+      "fault": 0,
+      "seed": 13001,
+      "duration_h": 4.0
+    },
+    {
+      "role": "calibration",
+      "fault": 0,
+      "seed": 13002,
+      "duration_h": 4.0
+    },
+    {
+      "role": "test",
+      "fault": 0,
+      "seed": 14000,
+      "duration_h": 4.0
+    },
+    {
+      "role": "test",
+      "fault": 1,
+      "seed": 14001,
+      "duration_h": 4.0
+    },
+    {
+      "role": "test",
+      "fault": 2,
+      "seed": 14002,
+      "duration_h": 4.0
+    },
+    {
+      "role": "test",
+      "fault": 3,
+      "seed": 14003,
+      "duration_h": 4.0
+    },
+    {
+      "role": "test",
+      "fault": 4,
+      "seed": 14004,
+      "duration_h": 4.0
+    },
+    {
+      "role": "test",
+      "fault": 5,
+      "seed": 14005,
+      "duration_h": 4.0
+    },
+    {
+      "role": "test",
+      "fault": 6,
+      "seed": 14006,
+      "duration_h": 4.0
+    },
+    {
+      "role": "test",
+      "fault": 7,
+      "seed": 14007,
+      "duration_h": 4.0
+    },
+    {
+      "role": "test",
+      "fault": 8,
+      "seed": 14008,
+      "duration_h": 4.0
+    },
+    {
+      "role": "test",
+      "fault": 9,
+      "seed": 14009,
+      "duration_h": 4.0
+    },
+    {
+      "role": "test",
+      "fault": 10,
+      "seed": 14010,
+      "duration_h": 4.0
+    },
+    {
+      "role": "test",
+      "fault": 11,
+      "seed": 14011,
+      "duration_h": 4.0
+    },
+    {
+      "role": "test",
+      "fault": 12,
+      "seed": 14012,
+      "duration_h": 4.0
+    },
+    {
+      "role": "test",
+      "fault": 13,
+      "seed": 14013,
+      "duration_h": 4.0
+    },
+    {
+      "role": "test",
+      "fault": 14,
+      "seed": 14014,
+      "duration_h": 4.0
+    },
+    {
+      "role": "test",
+      "fault": 15,
+      "seed": 14015,
+      "duration_h": 4.0
+    },
+    {
+      "role": "test",
+      "fault": 16,
+      "seed": 14016,
+      "duration_h": 4.0
+    },
+    {
+      "role": "test",
+      "fault": 17,
+      "seed": 14017,
+      "duration_h": 4.0
+    },
+    {
+      "role": "test",
+      "fault": 18,
+      "seed": 14018,
+      "duration_h": 4.0
+    },
+    {
+      "role": "test",
+      "fault": 19,
+      "seed": 14019,
+      "duration_h": 4.0
+    },
+    {
+      "role": "test",
+      "fault": 20,
+      "seed": 14020,
+      "duration_h": 4.0
+    }
+  ],
+  "backend": "python"
+}

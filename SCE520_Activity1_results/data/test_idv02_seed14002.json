@@ -1,0 +1,20 @@
+{
+  "settings": {
+    "role": "test",
+    "fault": 2,
+    "seed": 14002,
+    "duration_h": 4.0,
+    "onset_h": 1.0,
+    "dt_h": 0.0002777777777777778,
+    "record_interval": 180,
+    "backend": "python"
+  },
+  "run": "test_idv02_seed14002",
+  "role": "test",
+  "fault": 2,
+  "seed": 14002,
+  "samples": 81,
+  "end_time_h": 4.000000000000531,
+  "shutdown": false,
+  "shutdown_time_h": null
+}

@@ -1,0 +1,12 @@
+{
+  "name": "production_step",
+  "seed": 22001,
+  "requested_h": 8.0,
+  "end_h": 8.000000000001156,
+  "last_record_h": 8.000000000001156,
+  "shutdown": false,
+  "fault": 0,
+  "change": "production",
+  "event_h": 1.0,
+  "elapsed_s": 38.61984966399996
+}

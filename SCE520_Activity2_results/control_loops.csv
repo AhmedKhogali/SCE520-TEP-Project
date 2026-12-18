@@ -1,0 +1,20 @@
+loop,CV_or_constraint,measurement,MV_or_reference,implementation
+1,A feed flow,XMEAS 1,XMV 3,Flow PI
+2,D feed flow,XMEAS 2,XMV 1,Flow PI
+3,E feed flow,XMEAS 3,XMV 2,Flow PI
+4,A/C feed flow,XMEAS 4,XMV 4,Flow PI
+5,Purge flow,XMEAS 10,XMV 6,Flow PI
+6,Separator liquid flow,XMEAS 14,XMV 7,Flow PI
+7,Stripper product flow,XMEAS 17,XMV 8,Flow PI
+8,Production rate,XMEAS 17,Production index,PI + scheduled ramp
+9,Stripper level,XMEAS 15,Product flow reference,PI
+10,Separator level,XMEAS 12,Separator outlet reference,PI
+11,Reactor level,XMEAS 8,Separator temperature reference,Cascade PI
+12,Reactor pressure,XMEAS 7,Purge flow reference,Cascade PI
+13,Product G composition,XMEAS 40,D/E flow ratios,Slow analyzer PI
+14,A/(A+C) in reactor feed,"XMEAS 23,25",A feed ratio,Slow analyzer PI
+15,A+C in reactor feed,"XMEAS 23,25",Total A/C ratio,Slow analyzer PI
+16,Reactor temperature,XMEAS 9,XMV 10,PI
+17,Separator temperature,XMEAS 11,XMV 11,PI
+18,Maximum reactor pressure,XMEAS 7,Production index,Simplified override
+19,Condenser valve saturation,XMV 11,XMV 5,Simplified override

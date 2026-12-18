@@ -1,0 +1,12 @@
+{
+  "name": "pilot",
+  "seed": 22001,
+  "requested_h": 0.5,
+  "end_h": 0.4999999999999842,
+  "last_record_h": 0.4999999999999842,
+  "shutdown": false,
+  "fault": 0,
+  "change": "none",
+  "event_h": 1.0,
+  "elapsed_s": 2.793953456000054
+}

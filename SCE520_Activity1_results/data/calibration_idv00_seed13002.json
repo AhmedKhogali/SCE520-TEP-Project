@@ -1,0 +1,20 @@
+{
+  "settings": {
+    "role": "calibration",
+    "fault": 0,
+    "seed": 13002,
+    "duration_h": 4.0,
+    "onset_h": 1.0,
+    "dt_h": 0.0002777777777777778,
+    "record_interval": 180,
+    "backend": "python"
+  },
+  "run": "calibration_idv00_seed13002",
+  "role": "calibration",
+  "fault": 0,
+  "seed": 13002,
+  "samples": 81,
+  "end_time_h": 4.000000000000531,
+  "shutdown": false,
+  "shutdown_time_h": null
+}
